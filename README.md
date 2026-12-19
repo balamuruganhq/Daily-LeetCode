@@ -9,6 +9,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/balamurugan-io/Daily-LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/balamurugan-io/Daily-LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/balamurugan-io/Daily-LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/balamuruganhq/Daily-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Stack
 |  |
 | ------- |
@@ -43,6 +44,7 @@
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/balamurugan-io/Daily-LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/balamuruganhq/Daily-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/balamurugan-io/Daily-LeetCode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/balamurugan-io/Daily-LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/balamurugan-io/Daily-LeetCode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -116,4 +118,8 @@
 |  |
 | ------- |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/balamurugan-io/Daily-LeetCode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/balamuruganhq/Daily-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
